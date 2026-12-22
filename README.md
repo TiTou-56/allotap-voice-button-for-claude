@@ -40,7 +40,11 @@ Does it work on yours? Open an issue with your phone model and the method you us
 
 - AlloTap opens whichever assistant is set as default, so it should also work with others. Only Claude has been tested.
 - Some phones or earbuds always send the button to their own assistant. The **Recent presses** list shows whether your gesture reaches AlloTap.
-- **Locked screen:** AlloTap doesn't work when the phone is locked with a PIN, pattern or fingerprint. It only asks Android to open the assistant, and it can't unlock the phone. It works while the screen is unlocked, for example with GPS navigation running. Android's **Extend Unlock** may help by keeping the phone unlocked while your earbuds are connected, but I haven't tested it, and anyone holding your phone could use it during that time.
+- **Locked screen:** AlloTap can't unlock your phone, so it doesn't work while the phone is locked with a PIN, pattern or fingerprint. The fix is Android's **Extend Unlock**, which keeps your usual lock but holds the phone unlocked in situations you choose. On my Galaxy A53, with the screen off, the earbud button and the side button both open voice mode with either of these options:
+  - **On-body detection**: while you carry the phone.
+  - **Trusted devices**: while your earbuds or Bluetooth speaker are connected.
+
+  On Samsung, it's in Settings > Lock screen and AOD > Extend Unlock. You have to unlock the phone once first, and again after 4 hours at most. During that time, anyone holding your phone can use it. If you turned on **App lock** in the Claude app, it may still ask for your fingerprint.
 - Method 1 uses an Android function that isn't part of the public SDK (`SearchManager.launchAssist`), so a future Android update could break it. Methods 2 to 4 use the public `Activity.showAssist`.
 - Check your local rules before wearing earbuds on the road. In France, they're banned while driving or riding.
 
@@ -90,7 +94,12 @@ Sur certains téléphones, comme le Galaxy A53, ces boutons n'ouvrent pas Claude
 4. **Écouteurs ou kit voiture :** fais ton geste « assistant vocal » habituel. Si le téléphone demande quelle appli utiliser, choisis AlloTap, puis **Toujours**.
 5. **Touche latérale Samsung :** Réglages > Fonctions avancées > Touche latérale > Double appui > Ouvrir une application > AlloTap.
 
-**Écran verrouillé :** AlloTap ne marche pas quand le téléphone est verrouillé par un code, un schéma ou une empreinte. Elle demande seulement à Android d'ouvrir l'assistant et ne peut pas déverrouiller le téléphone. Elle marche tant que l'écran est déverrouillé, par exemple avec le GPS allumé. L'option **Extend Unlock** d'Android peut aider en gardant le téléphone déverrouillé tant que tes écouteurs sont connectés, mais je ne l'ai pas testée, et quelqu'un qui prend ton téléphone pourrait s'en servir pendant ce temps.
+**Écran verrouillé :** AlloTap ne peut pas déverrouiller ton téléphone, donc elle ne marche pas quand il est verrouillé par un code, un schéma ou une empreinte. La solution, c'est l'option **Prolonger le déverrouillage** d'Android (Extend Unlock) : elle garde ton verrouillage habituel, mais laisse le téléphone déverrouillé dans les situations que tu choisis. Sur mon Galaxy A53, écran éteint, le bouton des écouteurs et la touche latérale ouvrent bien le vocal avec l'une ou l'autre de ces options :
+
+- **Appareil porté** : tant que tu as le téléphone sur toi.
+- **Appareils de confiance** : tant que tes écouteurs ou ton enceinte Bluetooth sont connectés.
+
+Sur Samsung, c'est dans Paramètres > Écran de verrouillage et AOD > Prolonger le déverrouillage. Il faut déverrouiller le téléphone une première fois, puis de nouveau au bout de 4 heures maximum. Pendant ce temps, quelqu'un qui prend ton téléphone peut s'en servir. Si tu as activé **App lock** dans l'appli Claude, elle peut quand même te demander ton empreinte.
 
 En France, les écouteurs sont interdits en conduisant, y compris à deux-roues. Un kit intégré au casque est autorisé.
 
