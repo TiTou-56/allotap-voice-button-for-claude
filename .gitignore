@@ -1,0 +1,6 @@
+out/
+.tools/
+# Never commit a signing key
+*.p12
+*.jks
+*.keystore

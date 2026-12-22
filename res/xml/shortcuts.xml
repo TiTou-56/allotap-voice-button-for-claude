@@ -1,0 +1,7 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="settings" android:enabled="true"
+        android:icon="@mipmap/ic_launcher" android:shortcutShortLabel="@string/settings_short">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="io.github.titou_56.allotap"
+            android:targetClass="io.github.titou_56.allotap.SettingsActivity" />
+    </shortcut>
+</shortcuts>

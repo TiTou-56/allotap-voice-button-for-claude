@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name" translatable="false">AlloTap</string>
+    <string name="settings_name">AlloTap settings</string>
+    <string name="settings_short">Settings</string>
+    <string name="intro">Unofficial. No microphone access, no internet: this app only calls your phone\'s default assistant for you.</string>
+    <string name="step_assistant">1. Make Claude the assistant</string>
+    <string name="open_setting">Open the setting</string>
+    <string name="status_yes">✓ Claude is the phone\'s assistant.</string>
+    <string name="status_no">✗ Another app is the assistant for now. Choose “Digital assistant app”, then Claude.</string>
+    <string name="status_unknown">Check that “Digital assistant app” is set to Claude.</string>
+    <string name="status_missing">The Claude app isn\'t installed.</string>
+    <string name="step_test">2. Test</string>
+    <string name="test_hint">Voice mode should open and start listening right away.</string>
+    <string name="test_now">Test now</string>
+    <string name="method_hint">If voice mode doesn\'t open, pick another method and test again:</string>
+    <string name="method_system">1 - Through the system (recommended)</string>
+    <string name="method_assist">2 - Like an assistant button</string>
+    <string name="method_side">3 - Like holding the side button</string>
+    <string name="method_home">4 - Like holding Home</string>
+    <string name="step_headset">3. Earbuds or car kit</string>
+    <string name="headset_hint">Use your usual “voice assistant” gesture. If the phone asks which app to use, choose AlloTap, then “Always”.</string>
+    <string name="step_side">4. Samsung side button</string>
+    <string name="side_hint">Settings &gt; Advanced features &gt; Side button &gt; Double press &gt; Open app &gt; AlloTap.</string>
+    <string name="recent">Recent presses</string>
+    <string name="recent_empty">Nothing yet. If your earbud gesture doesn\'t show up here, the phone is sending it to another app.</string>
+    <string name="source_test">Test</string>
+    <string name="source_command">Headset (voice command)</string>
+    <string name="source_search">Headset (voice search)</string>
+    <string name="source_icon">Icon or side button</string>
+    <string name="result_sent">request sent, method %1$d</string>
+    <string name="result_backup">request sent, backup method</string>
+    <string name="result_failed">FAILED, method %1$d</string>
+    <string name="toast_failed">The assistant couldn\'t be opened. Check the default assistant.</string>
+    <string name="toast_settings">Open your phone\'s Settings by hand.</string>
+    <string name="made_by">Made by TitouMesh34 – T+T</string>
+    <string name="made_by_hint">Small workshop in the south of France: 3D printing, forge and mesh radio.</string>
+    <string name="site_link">titoumesh34.com</string>
+    <string name="toast_site">Open titoumesh34.com in your browser.</string>
+</resources>

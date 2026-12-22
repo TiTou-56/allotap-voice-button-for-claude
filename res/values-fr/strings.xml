@@ -1,0 +1,37 @@
+<resources>
+    <string name="settings_name">Réglages AlloTap</string>
+    <string name="settings_short">Réglages</string>
+    <string name="intro">Appli non officielle. Aucun accès au micro ni à internet : elle appelle juste l\'assistant par défaut du téléphone à ta place.</string>
+    <string name="step_assistant">1. Mettre Claude en assistant</string>
+    <string name="open_setting">Ouvrir le réglage</string>
+    <string name="status_yes">✓ Claude est bien l\'assistant du téléphone.</string>
+    <string name="status_no">✗ C\'est une autre appli pour l\'instant. Choisis « Assistant numérique », puis Claude.</string>
+    <string name="status_unknown">Vérifie que « Assistant numérique » est bien sur Claude.</string>
+    <string name="status_missing">L\'appli Claude n\'est pas installée.</string>
+    <string name="step_test">2. Tester</string>
+    <string name="test_hint">Le mode vocal doit s\'ouvrir et t\'écouter tout de suite.</string>
+    <string name="test_now">Tester maintenant</string>
+    <string name="method_hint">Si ça n\'ouvre pas le vocal, change de méthode et reteste :</string>
+    <string name="method_system">1 - Par le système (conseillée)</string>
+    <string name="method_assist">2 - Comme un bouton assistant</string>
+    <string name="method_side">3 - Comme l\'appui long sur la touche latérale</string>
+    <string name="method_home">4 - Comme l\'appui long sur Accueil</string>
+    <string name="step_headset">3. Écouteurs ou kit voiture</string>
+    <string name="headset_hint">Fais ton geste « assistant vocal » habituel. Si le téléphone demande quelle appli utiliser, choisis AlloTap, puis « Toujours ».</string>
+    <string name="step_side">4. Touche latérale Samsung</string>
+    <string name="side_hint">Réglages &gt; Fonctions avancées &gt; Touche latérale &gt; Double appui &gt; Ouvrir une application &gt; AlloTap.</string>
+    <string name="recent">Derniers appuis reçus</string>
+    <string name="recent_empty">Rien pour l\'instant. Si ton geste sur l\'écouteur n\'apparaît pas ici, c\'est que le téléphone l\'envoie à une autre appli.</string>
+    <string name="source_test">Test</string>
+    <string name="source_command">Écouteur (commande vocale)</string>
+    <string name="source_search">Écouteur (recherche vocale)</string>
+    <string name="source_icon">Icône ou touche latérale</string>
+    <string name="result_sent">demande envoyée, méthode %1$d</string>
+    <string name="result_backup">demande envoyée, méthode de secours</string>
+    <string name="result_failed">ÉCHEC, méthode %1$d</string>
+    <string name="toast_failed">L\'assistant n\'a pas pu s\'ouvrir. Vérifie l\'assistant par défaut.</string>
+    <string name="toast_settings">Ouvre les Réglages du téléphone à la main.</string>
+    <string name="made_by">Fait par TitouMesh34 – T+T</string>
+    <string name="made_by_hint">Petit atelier dans l\'Hérault : impression 3D, forge et radio mesh.</string>
+    <string name="toast_site">Ouvre titoumesh34.com dans ton navigateur.</string>
+</resources>
