@@ -94,14 +94,22 @@ Sur certains téléphones, comme le Galaxy A53, ces boutons n'ouvrent pas Claude
 4. **Écouteurs ou kit voiture :** fais ton geste « assistant vocal » habituel. Si le téléphone demande quelle appli utiliser, choisis AlloTap, puis **Toujours**.
 5. **Touche latérale Samsung :** Réglages > Fonctions avancées > Touche latérale > Double appui > Ouvrir une application > AlloTap.
 
-**Écran verrouillé :** AlloTap ne peut pas déverrouiller ton téléphone, donc elle ne marche pas quand il est verrouillé par un code, un schéma ou une empreinte. La solution, c'est l'option **Prolonger le déverrouillage** d'Android (Extend Unlock) : elle garde ton verrouillage habituel, mais laisse le téléphone déverrouillé dans les situations que tu choisis. Sur mon Galaxy A53, écran éteint, le bouton des écouteurs et la touche latérale ouvrent bien le vocal avec l'une ou l'autre de ces options :
+Pour revenir aux réglages : appui long sur l'icône d'AlloTap, puis **Réglages**.
 
-- **Appareil porté** : tant que tu as le téléphone sur toi.
-- **Appareils de confiance** : tant que tes écouteurs ou ton enceinte Bluetooth sont connectés.
+Il te faut Android 10 ou plus récent et l'[appli Claude](https://play.google.com/store/apps/details?id=com.anthropic.claude).
 
-Sur Samsung, c'est dans Paramètres > Écran de verrouillage et AOD > Prolonger le déverrouillage. Il faut déverrouiller le téléphone une première fois, puis de nouveau au bout de 4 heures maximum. Pendant ce temps, quelqu'un qui prend ton téléphone peut s'en servir. Si tu as activé **App lock** dans l'appli Claude, elle peut quand même te demander ton empreinte.
+### Bon à savoir
 
-En France, les écouteurs sont interdits en conduisant, y compris à deux-roues. Un kit intégré au casque est autorisé.
+- AlloTap ouvre l'assistant choisi par défaut sur le téléphone, donc elle devrait aussi marcher avec d'autres assistants. Seul Claude a été testé.
+- Pour l'instant, elle n'a été testée que sur un Samsung Galaxy A53 5G (écouteurs Bluetooth et touche latérale, méthode 1 « Par le système »). Si tu l'essaies sur un autre téléphone, ouvre une « issue » avec ton modèle et la méthode utilisée.
+- Certains téléphones ou écouteurs envoient toujours le bouton à leur propre assistant. La liste **Derniers appuis reçus** te montre si ton geste arrive jusqu'à AlloTap.
+- **Écran verrouillé :** AlloTap ne peut pas déverrouiller ton téléphone, donc elle ne marche pas quand il est verrouillé par un code, un schéma ou une empreinte. La solution, c'est l'option **Prolonger le déverrouillage** d'Android (Extend Unlock) : elle garde ton verrouillage habituel, mais laisse le téléphone déverrouillé dans les situations que tu choisis. Sur mon Galaxy A53, écran éteint, le bouton des écouteurs et la touche latérale ouvrent bien le vocal avec l'une ou l'autre de ces options :
+  - **Appareil porté** : tant que tu as le téléphone sur toi.
+  - **Appareils de confiance** : tant que tes écouteurs ou ton enceinte Bluetooth sont connectés.
+
+  Sur Samsung, c'est dans Paramètres > Écran de verrouillage et AOD > Prolonger le déverrouillage. Il faut déverrouiller le téléphone une première fois, puis de nouveau au bout de 4 heures maximum. Pendant ce temps, quelqu'un qui prend ton téléphone peut s'en servir. Si tu as activé **App lock** dans l'appli Claude, elle peut quand même te demander ton empreinte.
+- La méthode 1 utilise une fonction d'Android qui n'est pas publique (`SearchManager.launchAssist`), donc une future mise à jour d'Android pourrait la casser. Les méthodes 2 à 4 utilisent la fonction publique `Activity.showAssist`.
+- En France, les écouteurs sont interdits en conduisant, y compris à deux-roues. Un kit intégré au casque est autorisé.
 
 Projet non officiel, sans lien avec Anthropic.
 
